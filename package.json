@@ -7,6 +7,10 @@
   "description": "",
   "main": "index.js",
   "author": "",
+  "funding": {
+    "type": "individual",
+    "url": "https://webship.co/sponsor"
+  },
   "license": "MIT",
   "private": false,
   "scripts": {
